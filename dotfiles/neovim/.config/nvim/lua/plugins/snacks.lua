@@ -3,6 +3,9 @@ local snacks = require("snacks")
 snacks.setup({
 	explorer = { replace_netrw = true, trash = false },
 	notifier = {},
+	input = {
+		icon = ">",
+	},
 	picker = {
 		ui_select = true,
 		sources = {
@@ -45,6 +48,11 @@ snacks.setup({
 		},
 	},
 })
+
+-- transparent background for pickers
+vim.api.nvim_set_hl(0, "FloatTitle", { bg = "none" })
+vim.api.nvim_set_hl(0, "FloatBorder", { bg = "none" })
+vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
 
 -- set key bindings
 vim.keymap.set("n", "<leader>e", function()
