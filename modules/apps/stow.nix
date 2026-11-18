@@ -52,7 +52,7 @@ in
         pkgs.stow
       ];
 
-      systemd.user.services."stow-nix-${userName}" = {
+      systemd.services."stow-nix-${userName}" = {
         description = "Apply stow dotfiles for user ${userName}";
         serviceConfig = {
           Type = "oneshot";
