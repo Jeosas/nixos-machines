@@ -13,8 +13,7 @@ snacks.setup({
 			grep = { hidden = true, ignored = false, follow = true },
 			keymaps = { global = true, ["local"] = true },
 			explorer = {
-				cwd = vim.uv.cwd(),
-				layout = { preset = "sidebar", layout = { width = 0.15, min_width = 30 } },
+				layout = { preset = "sidebar", layout = { width = 0.15, min_width = 80 } },
 				hidden = true,
 				ignored = true,
 				follow_file = true,
@@ -22,7 +21,6 @@ snacks.setup({
 				git_untracked = true,
 				diagnostics = true,
 				auto_close = true,
-				include = { ".gitattributes", ".gitignored", ".github", ".ci", ".opencode", ".agents" },
 				exclude = {
 					"*/node_modules",
 					"*/__pycache__",
