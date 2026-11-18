@@ -8,17 +8,27 @@ rgr() {
   rg --null -l "$1" | xargs -0 sed -i "s/$1/$2/g"
 }
 
-# Sync bach history across terminal windows
-PROMPT_COMMAND="${PROMPT_COMMAND:+$PROMPT_COMMAND$'\n'}history -a; history -c; history -r"
-
 # Commands that should be applied only for interactive shells.
 [[ $- == *i* ]] || return
 
-HISTCONTROL=erasedups:ignoredups:ignorespace
-HISTFILESIZE=100000
+# Save history in memory
 HISTSIZE=10000
-
+# Save history to disk (will have to grep ~/.bash_history for full listing)
+HISTFILESIZE=2000000
+# Append to history instead of overwrite
 shopt -s histappend
+# Ignore redundant or space commands
+HISTCONTROL=ignoreboth
+# Ignore more
+HISTIGNORE='ls:ll:l:pwd:clear:history'
+# Set time format
+HISTTIMEFORMAT='%F %T '
+# Multiple commands on one line show up as a single line
+shopt -s cmdhist
+
+# Up/Down history search
+bind '"\e[A": history-search-backward'
+bind '"\e[B": history-search-forward'
 
 # Aliases
 alias -- ~='cd ~'

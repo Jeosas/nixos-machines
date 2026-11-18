@@ -24,6 +24,6 @@
 
 ## Planned modifications
 
-- [ ] Resetup bash (prompt, history, path ellid, vi mode)
+- [x] Resetup bash (prompt, history, path ellid, vi mode)
 - [x] move from hyprland to swaywm
 - [x] move from wofi to fuzzel
