@@ -21,12 +21,12 @@ in
     ./desktop/greetd.nix
     ./desktop/dunst.nix
     ./desktop/fuzzel.nix
-    ./desktop/hyprland.nix
-    ./desktop/hyprlock.nix
-    ./desktop/hyprpaper.nix
+    # ./desktop/hyprland.nix
+    # ./desktop/hyprlock.nix
+    # ./desktop/hyprpaper.nix
     ./desktop/swaywm.nix
     ./desktop/waybar.nix
-    ./desktop/wofi.nix
+    # ./desktop/wofi.nix
     ./hardware.nix
     ./suites/base.nix
     ./suites/gaming.nix

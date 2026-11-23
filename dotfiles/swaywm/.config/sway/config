@@ -2,3 +2,5 @@ include ~/.config/sway/config.d/*
 
 workspace_layout default
 xwayland enable
+
+include /etc/sway/config.d/*

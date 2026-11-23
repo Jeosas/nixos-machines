@@ -16,6 +16,21 @@ in
   };
 
   config = {
+    # Screen sharing
+    xdg.portal = {
+      enable = true;
+      config.common.default = "*";
+      extraPortals = with pkgs; [
+        xdg-desktop-portal-wlr
+        xdg-desktop-portal-gtk
+      ];
+    };
+    services.pipewire = {
+      enable = true;
+      alsa.enable = true;
+      pulse.enable = true;
+    };
+
     programs.sway = {
       enable = true;
       xwayland.enable = true;

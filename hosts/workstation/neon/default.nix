@@ -23,11 +23,11 @@ in
         enableBluetooth = true;
       };
 
-      desktop = {
-        hyprland = {
-          hostConfigGroup = "hyprland-neon";
-        };
-      };
+      # desktop = {
+      #   hyprland = {
+      #     hostConfigGroup = "hyprland-neon";
+      #   };
+      # };
 
       suites = {
         games.enable = true;
