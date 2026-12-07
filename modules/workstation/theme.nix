@@ -13,6 +13,7 @@ in
         packages = [ theme.cursor.package ];
 
         pointerCursor = {
+          enable = true;
           inherit (theme.cursor) name package;
           size = 24;
 

@@ -4,11 +4,11 @@ let
   version = "latest";
   src = fetchurl {
     url = "https://launcher.cdn.ankama.com/installers/production/Ankama%20Launcher-Setup-x86_64.AppImage";
-    sha256 = "QtDgAYEIVMPLslxnP2yMFZKazDAWCDGMNH/HrXVc9Zo=";
+    sha256 = "FBse1Ux9oRgIz3uGJxWRQ309QIXOYiO0/Eo3Byi9wos=";
     name = "ankama-launcher.AppImage";
   };
 
-  appimageContents = appimageTools.extractType2 {
+  appimageContents = appimageTools.extract {
     inherit src pname version;
   };
 in

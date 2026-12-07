@@ -82,8 +82,5 @@ in
       devmon.enable = true;
       udisks2.enable = true;
     };
-
-    # autoMount/mtp
-    environment.systemPackages = with pkgs; [ jmtpfs ];
   };
 }
