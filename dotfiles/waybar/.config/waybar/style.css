@@ -3,7 +3,7 @@
   border-radius: 0;
   font-family: "M+1Code Nerd Font";
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
   min-height: 0;
   color: #cdd6f4;
 }
@@ -33,10 +33,14 @@ tooltip label {
 
 #workspaces button {
   padding: 0 4px;
+}
+
+#workspaces button label {
   color: #cdd6f4;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 700;
 }
+
 #workspaces button:hover {
   background-color: inherit;
 }
